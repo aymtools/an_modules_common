@@ -1,5 +1,6 @@
 import 'package:an_modules/an_modules.dart';
 import 'package:anlifecycle/anlifecycle.dart';
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 
 /// 启动一个模块化的app
