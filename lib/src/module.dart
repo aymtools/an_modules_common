@@ -20,9 +20,9 @@ bool _isRegistered = false;
 
 Future<void> _initializer(MIContext context) async {
   if (_isRegistered) return;
-  _isRegistered = true;
   if (context.isRetry) return;
   final uiContext = context.context;
   final appExt = Lifecycle.of(uiContext, listen: false).getAppExtData();
   await initSharedPreferences(appExt);
+  _isRegistered = true;
 }
